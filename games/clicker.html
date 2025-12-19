@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clicker Game | RevoFun</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-gray-900 text-white min-h-screen flex items-center justify-center"
+  >
+    <div class="bg-gray-800 p-8 rounded-lg w-full max-w-md text-center">
+      <h1 class="text-2xl font-bold mb-2">Clicker Game</h1>
+      <p class="text-gray-400 mb-4">
+        Click as many times as you can before the time runs out.
+      </p>
+
+      <h2 id="score" class="text-xl mb-4">Score: 0</h2>
+
+      <div class="flex flex-col items-center gap-3">
+        <button
+          id="clickBtn"
+          class="bg-purple-600 px-6 py-3 rounded text-lg hover:bg-purple-700 disabled:opacity-60"
+          disabled
+        >
+          CLICK ME
+        </button>
+
+        <div class="flex gap-2">
+          <button
+            id="startBtn"
+            class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700"
+          >
+            Start 10s
+          </button>
+          <button
+            id="resetHighBtn"
+            class="bg-gray-600 px-4 py-2 rounded hover:bg-gray-700"
+          >
+            Reset Highscore
+          </button>
+        </div>
+
+        <p id="clickMessage" class="mt-2 text-green-400"></p>
+        <p class="mt-2 text-gray-400">
+          Time left: <span id="timer">10</span>s — Highscore:
+          <span id="highscore">0</span>
+        </p>
+      </div>
+
+      <button
+        onclick="location.href='../index.html'"
+        class="mt-6 text-sm text-blue-400 hover:underline"
+      >
+        Back to Home
+      </button>
+    </div>
+
+    <script src="../js/clicker.js"></script>
+  </body>
+</html>
